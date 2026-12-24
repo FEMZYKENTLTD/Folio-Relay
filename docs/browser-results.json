@@ -1,0 +1,94 @@
+{
+  "surface": "/folio-relay/ (local static preview)",
+  "browsers": {
+    "chromium": {
+      "version": "159.0.8154.6",
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "axe": {
+        "catalog": {
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "version": "4.10.3"
+        },
+        "filtered-mobile": {
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "version": "4.10.3"
+        },
+        "workbench": {
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "version": "4.10.3"
+        }
+      },
+      "scriptErrors": [],
+      "externalRequests": [],
+      "passed": [
+        "catalog",
+        "filter-sort",
+        "shared view",
+        "XSD-valid XML preview",
+        "download",
+        "clipboard fallback",
+        "fetch retry"
+      ]
+    },
+    "firefox": {
+      "version": "159.0",
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "axe": {
+        "catalog": {
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "version": "4.10.3"
+        },
+        "filtered-mobile": {
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "version": "4.10.3"
+        },
+        "workbench": {
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "version": "4.10.3"
+        }
+      },
+      "scriptErrors": [],
+      "externalRequests": [],
+      "passed": [
+        "catalog",
+        "filter-sort",
+        "shared view",
+        "XSD-valid XML preview",
+        "download",
+        "clipboard fallback",
+        "fetch retry"
+      ]
+    }
+  },
+  "catalogSha256": "c33c7160876514ce32df17dc062272eb66936271ada87ba243f11b6bce799f0e"
+}

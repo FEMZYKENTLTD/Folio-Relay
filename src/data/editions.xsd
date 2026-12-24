@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:fr="urn:example:folio-relay:editions:v1"
+    targetNamespace="urn:example:folio-relay:editions:v1" elementFormDefault="qualified">
+  <xs:simpleType name="Caption">
+    <xs:restriction base="xs:token"><xs:minLength value="1"/><xs:maxLength value="72"/></xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Title">
+    <xs:restriction base="xs:token"><xs:minLength value="1"/><xs:maxLength value="96"/></xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Summary">
+    <xs:restriction base="xs:token"><xs:minLength value="1"/><xs:maxLength value="360"/></xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="EditionCode">
+    <xs:restriction base="xs:string"><xs:pattern value="FR-[0-9]{3}"/></xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Genre">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Design"/><xs:enumeration value="Essays"/>
+      <xs:enumeration value="Fiction"/><xs:enumeration value="Nature"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Format">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Clothbound"/><xs:enumeration value="Paperback"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Cover">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="plum"/><xs:enumeration value="clay"/><xs:enumeration value="moss"/>
+      <xs:enumeration value="frost"/><xs:enumeration value="sand"/><xs:enumeration value="dusk"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Year">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1450"/><xs:maxInclusive value="2100"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="PageCount">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/><xs:maxInclusive value="9999"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:complexType name="Edition">
+    <xs:sequence>
+      <xs:element name="title" type="fr:Title"/>
+      <xs:element name="creator" type="fr:Caption"/>
+      <xs:element name="imprint" type="fr:Caption"/>
+      <xs:element name="year" type="fr:Year"/>
+      <xs:element name="pages" type="fr:PageCount"/>
+      <xs:element name="genre" type="fr:Genre"/>
+      <xs:element name="format" type="fr:Format"/>
+      <xs:element name="cover" type="fr:Cover"/>
+      <xs:element name="summary" type="fr:Summary"/>
+    </xs:sequence>
+    <xs:attribute name="code" type="fr:EditionCode" use="required"/>
+    <xs:attribute name="available" type="xs:boolean" use="required"/>
+  </xs:complexType>
+  <xs:element name="editions">
+    <xs:complexType>
+      <xs:sequence><xs:element name="edition" type="fr:Edition" maxOccurs="200"/></xs:sequence>
+      <xs:attribute name="version" type="xs:positiveInteger" use="required" fixed="1"/>
+    </xs:complexType>
+    <xs:key name="uniqueCode"><xs:selector xpath="fr:edition"/><xs:field xpath="@code"/></xs:key>
+  </xs:element>
+</xs:schema>

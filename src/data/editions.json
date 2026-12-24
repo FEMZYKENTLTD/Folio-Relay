@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "editions": [
+    {
+      "id": "FR-001", "title": "The Quiet Atlas", "creator": "Mara Vale",
+      "imprint": "North Window Press", "year": 2025, "pages": 208,
+      "genre": "Fiction", "format": "Clothbound", "available": true, "cover": "plum",
+      "summary": "A map restorer traces a vanished coastal town through the marginal notes of its last surveyor."
+    },
+    {
+      "id": "FR-002", "title": "A Field Guide to Rain", "creator": "Sofia Marín",
+      "imprint": "Glasshouse Editions", "year": 2024, "pages": 176,
+      "genre": "Nature", "format": "Paperback", "available": true, "cover": "moss",
+      "summary": "Notebook entries on storms, moss and the small climates we overlook on our daily walks."
+    },
+    {
+      "id": "FR-003", "title": "Margins & Other Places", "creator": "Ibrahim Bell",
+      "imprint": "Broadleaf Studio", "year": 2026, "pages": 144,
+      "genre": "Design", "format": "Clothbound", "available": true, "cover": "clay",
+      "summary": "An illustrated essay on white space, print grids and the rooms that teach us to notice absence."
+    },
+    {
+      "id": "FR-004", "title": "Soft Geometry", "creator": "Lena Okafor",
+      "imprint": "Broadleaf Studio", "year": 2023, "pages": 192,
+      "genre": "Design", "format": "Paperback", "available": false, "cover": "frost",
+      "summary": "A designer collects the imperfect curves of daily objects and draws new forms from them."
+    },
+    {
+      "id": "FR-005", "title": "A Room for Echoes", "creator": "Niko Ames",
+      "imprint": "North Window Press", "year": 2026, "pages": 260,
+      "genre": "Fiction", "format": "Clothbound", "available": true, "cover": "dusk",
+      "summary": "Three former tenants leave letters inside a building about to be converted into an archive."
+    },
+    {
+      "id": "FR-006", "title": "A Measure of Light", "creator": "Ada Sen",
+      "imprint": "Stillpoint Books", "year": 2022, "pages": 120,
+      "genre": "Essays", "format": "Paperback", "available": true, "cover": "sand",
+      "summary": "Short readings about windows, afternoon light and the way a place keeps time."
+    },
+    {
+      "id": "FR-007", "title": "Where the River Pauses", "creator": "Tomi Rivers",
+      "imprint": "Glasshouse Editions", "year": 2025, "pages": 232,
+      "genre": "Nature", "format": "Clothbound", "available": false, "cover": "frost",
+      "summary": "An account of one river bend told through observations gathered across four seasons."
+    },
+    {
+      "id": "FR-008", "title": "The Library After Dark", "creator": "Jules Mora",
+      "imprint": "Inkwood Collective", "year": 2024, "pages": 160,
+      "genre": "Essays", "format": "Paperback", "available": true, "cover": "plum",
+      "summary": "Essays on night reading, lending cards and what a small public collection can hold for a city."
+    }
+  ]
+}

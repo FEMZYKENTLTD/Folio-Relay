@@ -1,0 +1,14 @@
+{
+  "name": "folio-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An independent editions catalog and XML/JSON workbench.",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test test/*.test.mjs",
+    "verify": "npm run build && npm test"
+  }
+}

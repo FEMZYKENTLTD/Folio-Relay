@@ -1,0 +1,2 @@
+# Optional Python verification; there are no browser/runtime dependencies.
+lxml==6.1.3
